@@ -1,0 +1,3 @@
+[Akamedia](https://akamedia.ae/) is a creative team that is always full of energy and creative ideas. We create ads, music videos, feature films, documentaries, animation, and interactive media objects.
+Video production includes: pre-production (writing a script, developing a strategy, images, finding locations, drawing storyboards, etc.), production (shooting, recording sound, etc.), post-production (editing, color correction, composing, graphics, writing music, mixing and mastering sound, etc.)
+Our specialists have experience in creating documentaries, music videos, animation projects, as well as experience in shooting commercials and mass events.
